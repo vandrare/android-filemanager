@@ -70,7 +70,7 @@ You can also copy the APK to a USB stick and install it with a file manager or t
 ## Build
 
 Requirements:
-- JDK 17–21. `mise.toml` pins Temurin 21.
+- JDK 17–21. `mise.toml` pins Temurin 21. If your default `java` is newer, run Gradle as `mise exec -- ./gradlew …`.
 - The Android SDK, with platform 35 and build-tools. Point `local.properties` at it with `sdk.dir=/path/to/Android/Sdk`.
 
 ```sh
