@@ -1,0 +1,22 @@
+# Network libraries use reflection / optional dependencies
+-keep class jcifs.** { *; }
+-keep class com.jcraft.jsch.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keep class org.apache.commons.net.** { *; }
+-keep class fi.iki.elonen.** { *; }
+-dontwarn jcifs.**
+-dontwarn com.jcraft.jsch.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.apache.commons.net.**
+-dontwarn org.slf4j.**
+-dontwarn org.ietf.jgss.**
+-dontwarn javax.naming.**
+-dontwarn org.newsclub.**
+-dontwarn com.sun.jna.**
+-dontwarn org.apache.logging.**
+-dontwarn org.conscrypt.**
+-dontwarn org.openjsse.**
+-dontwarn okhttp3.internal.platform.**
+-keepclassmembers class app.tvfiles.** { *** Companion; }
+-keep,includedescriptorclasses class app.tvfiles.**$$serializer { *; }
+-keepclassmembers class app.tvfiles.** { kotlinx.serialization.KSerializer serializer(...); }
