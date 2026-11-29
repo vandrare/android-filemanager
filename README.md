@@ -54,12 +54,12 @@ Built with Kotlin and Jetpack Compose. Requires Android 8.0 (API 26) or newer.
 
 ## Install
 
-Grab `app-release.apk` from a build (see below), then:
+Download `TvFileManager.apk` from the [latest release](https://github.com/vandrare/android-filemanager/releases/latest), or build it yourself (see below). Then:
 
 ```sh
 # On the TV, enable Developer options → USB/Network debugging first
 adb connect <tv-ip>:5555
-adb install -r app/build/outputs/apk/release/app-release.apk
+adb install -r TvFileManager.apk
 
 # Most Android TVs have no "All files access" settings screen, so grant it from adb:
 adb shell appops set --uid app.tvfiles MANAGE_EXTERNAL_STORAGE allow
@@ -129,3 +129,7 @@ Every protocol implements the same `FileProvider` interface (list, stat, openRea
 - Saved passwords (and SFTP key passphrases) are stored encrypted. The encryption key never leaves the Android Keystore, and uninstalling the app destroys it. SFTP private keys are read from the file path you choose, so keep that file somewhere private.
 - Web share has no authentication. Anyone on your LAN can reach it while it is running, so turn it off when you are done. Paths are confined to the shared folder.
 - FTP and plain WebDAV send credentials in clear text. Use FTPS, SFTP or WebDAV over HTTPS on untrusted networks.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
